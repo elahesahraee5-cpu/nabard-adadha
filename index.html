@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نبرد عددها</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <section id="startScreen" class="card">
+    <h1>⚔️ نبرد عددها ⚔️</h1>
+    <p class="subtitle">بازی آموزشی فصل اول ریاضی پنجم</p>
+
+    <input id="studentName" type="text" placeholder="نام دانش‌آموز را وارد کن">
+
+    <h3>آواتار خودت را انتخاب کن</h3>
+    <div class="avatars">
+      <button class="avatar active">🦁</button>
+      <button class="avatar">🐯</button>
+      <button class="avatar">🦊</button>
+      <button class="avatar">🐼</button>
+      <button class="avatar">🐵</button>
+      <button class="avatar">🐰</button>
+      <button class="avatar">🐸</button>
+      <button class="avatar">🐨</button>
+    </div>
+
+    <button class="main-btn" onclick="startGame()">شروع نبرد</button>
+  </section>
+
+  <section id="gameScreen" class="card hidden">
+    <div class="topbar">
+      <div id="playerBox"></div>
+      <div id="hearts">❤️❤️❤️❤️❤️</div>
+      <div>⭐ <span id="score">0</span></div>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <p id="questionCounter"></p>
+    <h2 id="questionText"></h2>
+
+    <div id="optionsBox"></div>
+
+    <div id="feedback"></div>
+    <button id="nextBtn" class="main-btn hidden" onclick="nextQuestion()">ادامه</button>
+  </section>
+
+  <section id="endScreen" class="card hidden">
+    <h1>🏁 پایان نبرد</h1>
+    <div id="finalMedal" class="big-medal"></div>
+    <h2 id="finalTitle"></h2>
+    <p id="finalResult"></p>
+    <p>🥇 بهترین رکورد: <span id="bestRecord">0</span></p>
+    <button class="main-btn" onclick="location.reload()">شروع دوباره</button>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
